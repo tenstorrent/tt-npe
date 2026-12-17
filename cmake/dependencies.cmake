@@ -11,6 +11,7 @@ include(${PROJECT_SOURCE_DIR}/cmake/CPM.cmake)
 ############################################################################################################################
 include(FetchContent)
 
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 set(ZSTD_BUILD_STATIC ON)
 set(ZSTD_BUILD_SHARED OFF)
 set(ZSTD_BUILD_PROGRAMS OFF)
